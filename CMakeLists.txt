@@ -62,3 +62,13 @@ add_executable(Listing_5_4 Lessons_cpp/Chapter_5/Listing_5_4/main.cpp)
 add_executable(Listing_5_5 Lessons_cpp/Chapter_5/Listing_5_5/main.cpp)
 add_executable(Listing_5_6 Lessons_cpp/Chapter_5/Listing_5_6/main.cpp)
 add_executable(Listing_5_7 Lessons_cpp/Chapter_5/Listing_5_7/main.cpp)
+<<<<<<< Updated upstream
+=======
+add_executable(Listing_5_8 Lessons_cpp/Chapter_5/Listing_5_8/main.cpp)
+add_executable(Listing_5_9 Lessons_cpp/Chapter_5/Listing_5_9/main.cpp)
+add_executable(Listing_5_10 Lessons_cpp/Chapter_5/Listing_5_10/main.cpp)
+add_executable(Task_5_1 Lessons_cpp/Chapter_5/Task_1/main.cpp)
+add_executable(Task_5_2 Lessons_cpp/Chapter_5/Task_2/main.cpp)
+add_executable(Task_5_3 Lessons_cpp/Chapter_5/Task_3/main.cpp)
+add_executable(Task_5_4 Lessons_cpp/Chapter_5/Task_4/main.cpp)
+>>>>>>> Stashed changes

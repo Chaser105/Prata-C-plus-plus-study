@@ -1,5 +1,5 @@
 // Стандарт С++11:
-
+/*
 #include <iostream>
 
 int main()
