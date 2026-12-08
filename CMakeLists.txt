@@ -4,6 +4,9 @@ project(Prata_Study)
 set(CMAKE_CXX_STANDARD 26)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+# Ищем библиотеку ICU один раз для всего проекта
+find_package(ICU REQUIRED COMPONENTS uc)
+
 # 1. Рекурсивно находим все файлы .cpp в проекте
 file(GLOB_RECURSE ALL_CPP_FILES "*.cpp")
 
@@ -25,6 +28,7 @@ foreach(source_file ${ALL_CPP_FILES})
     # Если такая цель еще не создана, собираем её
     if(NOT TARGET ${exe_name})
         add_executable(${exe_name} ${SUB_SOURCES})
+        target_link_libraries(${exe_name} PRIVATE ICU::uc)
     endif()
 endforeach()
 
@@ -69,12 +73,13 @@ add_executable(Task_5_1 Lessons_cpp/Chapter_5/Task_1/main.cpp)
 add_executable(Task_5_2 Lessons_cpp/Chapter_5/Task_2/main.cpp)
 add_executable(Task_5_3 Lessons_cpp/Chapter_5/Task_3/main.cpp)
 add_executable(Task_5_4 Lessons_cpp/Chapter_5/Task_4/main.cpp)
-<<<<<<< Updated upstream
 add_executable(Task_5_5 Lessons_cpp/Chapter_5/Task_5/main.cpp)
 add_executable(Task_5_6 Lessons_cpp/Chapter_5/Task_6/main.cpp)
-=======
 add_executable(Task_5_7 Lessons_cpp/Chapter_5/Task_7/main.cpp)
 add_executable(Task_5_8 Lessons_cpp/Chapter_5/Task_8/main.cpp)
 add_executable(Task_5_10 Lessons_cpp/Chapter_5/Task_10/main.cpp)
 add_executable(Listing_6_1 Lessons_cpp/Chapter_6/Listing_6_1/main.cpp)
->>>>>>> Stashed changes
+add_executable(Listing_6_6 Lessons_cpp/Chapter_6/Listing_6_6/main.cpp)
+add_executable(Listing_6_7 Lessons_cpp/Chapter_6/Listing_6_7/main.cpp)
+add_executable(Listing_6_8 Lessons_cpp/Chapter_6/Listing_6_8/main.cpp)
+add_executable(Listing_6_9 Lessons_cpp/Chapter_6/Listing_6_9/main.cpp)
