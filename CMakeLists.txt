@@ -57,7 +57,6 @@ add_executable(Listing_4_21 Lessons_cpp/Chapter_4/Listing_4_21/main.cpp)
 add_executable(Listing_4_22 Lessons_cpp/Chapter_4/Listing_4_22/main.cpp)
 add_executable(Listing_4_23 Lessons_cpp/Chapter_4/Listing_4_23/main.cpp)
 add_executable(Listing_4_24 Lessons_cpp/Chapter_4/Listing_4_24/main.cpp)
-<<<<<<< Updated upstream
 add_executable(Task_4_7 Lessons_cpp/Chapter_4/Task_7/main.cpp)
 add_executable(Task_4_8 Lessons_cpp/Chapter_4/Task_8/main.cpp)
 add_executable(Listing_5_1 Lessons_cpp/Chapter_5/Listing_5_1/main.cpp)
@@ -83,6 +82,7 @@ add_executable(Listing_6_1 Lessons_cpp/Chapter_6/Listing_6_1/main.cpp)
 add_executable(Listing_6_6 Lessons_cpp/Chapter_6/Listing_6_6/main.cpp)
 add_executable(Listing_6_7 Lessons_cpp/Chapter_6/Listing_6_7/main.cpp)
 add_executable(Listing_6_8 Lessons_cpp/Chapter_6/Listing_6_8/main.cpp)
+<<<<<<< Updated upstream
 add_executable(Listing_6_9 Lessons_cpp/Chapter_6/Listing_6_9/main.cpp)
 <<<<<<< Updated upstream
 =======
@@ -96,4 +96,13 @@ add_executable(Listing_5_6 Lessons_cpp/Chapter_5/Listing_5_6/main.cpp)
 =======
 add_executable(Listing_6_13 Lessons_cpp/Chapter_6/Listing_6_13/main.cpp)
 add_executable(Listing_6_14 Lessons_cpp/Chapter_6/Listing_6_14/main.cpp)
+>>>>>>> Stashed changes
+=======
+add_executable(Listing_6_9 Lessons_cpp/Chapter_6/Listing_6_9/main.cpp)
+add_executable(Task_4_5 Lessons_cpp/Chapter_4/Task_5/main.cpp)
+add_executable(Task_4_6 Lessons_cpp/Chapter_4/Task_6/main.cpp)
+add_executable(Task_4_9 Lessons_cpp/Chapter_4/Task_6/main.cpp)
+add_executable(Task_4_10 Lessons_cpp/Chapter_4/Task_10/main.cpp)
+add_executable(Listing_6_14 Lessons_cpp/Chapter_6/Listing_6_14/main.cpp)
+add_executable(Listing_6_15 Lessons_cpp/Chapter_6/Listing_6_15/main.cpp)
 >>>>>>> Stashed changes
